@@ -1,0 +1,4 @@
+{
+  "error": "402 Client Error: Payment Required for url: https://api.deepseek.com/chat/completions",
+  "status": "error"
+}
